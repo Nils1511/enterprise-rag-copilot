@@ -1,0 +1,61 @@
+# Python dependencies and environments
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node/React dependencies and builds
+node_modules/
+dist/
+build/
+.svelte-kit/
+.next/
+
+# Databases and locks
+*.db
+*.db-journal
+*.db-wal
+*.sqlite3
+
+# Local Configuration and Credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Evaluation Reports
+evaluation_report.csv
+evaluation_report.json
+evaluation_report_*.csv
+evaluation_report_*.json
+
+# Scratch files and diagnostics
+/scratch/
+replace_models.py
+diagnose.py
+list_models.py
+test_rotation.py
+remove_emojis.py
+
+# Candidate assignment and dataset
+Businos_AI_Engineer_Candidate_Assignment.docx
+Businos_AI_Engineer_Candidate_Dataset/
+Businos_AI_Engineer_Candidate_Dataset.zip
