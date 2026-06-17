@@ -133,7 +133,7 @@ Allows drag-and-drop or absolute directory path ingestion of text, docx, pdf, an
 ### 3. Interactive QA Workspace
 The Copilot interface where users ask vendor security questions, visualize hierarchical chunk context, check calculated risk metrics, and trigger review escalation.
 
-> ![QA Workplace Screenshot](screenshots/QA_workplace_2.png)
+> ![QA Workplace Screenshot](screenshots/QA_workspace_2.png)
 ---
 
 ### 4. RAG Regression Evaluation Harness
