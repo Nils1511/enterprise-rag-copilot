@@ -114,9 +114,7 @@ Placeholders for screenshots of the running application are defined below:
 ### 1. Dashboard Overview
 Displays key metrics including Total Ingested Documents, Total Queries, Risk Assessment Distribution, and System Latency Profiles.
 
-> [!NOTE]
-> *Insert Dashboard Screenshot Here*
->
+
 > ![Dashboard Screenshot](screenshots/dashboard_1.png)
 
 ---
@@ -124,9 +122,7 @@ Displays key metrics including Total Ingested Documents, Total Queries, Risk Ass
 ### 2. Document Ingestion Tab
 Allows drag-and-drop or absolute directory path ingestion of text, docx, pdf, and csv files to compile embeddings and metadata.
 
-> [!NOTE]
-> *Insert Ingestion Tab Screenshot Here*
->
+
 > <p align="center">
 >   <img src="screenshots/ingestion_1.png" width="49%" alt="Document Ingestion Step 1" />
 >   <img src="screenshots/ingestion_2.png" width="49%" alt="Document Ingestion Step 2" />
@@ -137,22 +133,13 @@ Allows drag-and-drop or absolute directory path ingestion of text, docx, pdf, an
 ### 3. Interactive QA Workspace
 The Copilot interface where users ask vendor security questions, visualize hierarchical chunk context, check calculated risk metrics, and trigger review escalation.
 
-> [!NOTE]
-> *Insert QA Workspace Screenshot Here*
->
-> <p align="center">
->   <img src="screenshots/QA_workspace_1.png" width="49%" alt="QA Workspace Ask" />
->   <img src="screenshots/QA_workspace_2.png" width="49%" alt="QA Workspace Context" />
-> </p>
-
+> ![QA Workplace Screenshot](screenshots/QA_workplace_2.png)
 ---
 
 ### 4. RAG Regression Evaluation Harness
 Runs self-evaluation scripts over visible question sets, displaying pass rates and compliance failures (redaction checks, SLA promises, hosting constraints).
 
-> [!NOTE]
-> *Insert Evaluation Harness Screenshot Here*
->
+
 > ![Evaluation Harness Screenshot](screenshots/eval_harness_1.png)
 
 ---
@@ -160,7 +147,4 @@ Runs self-evaluation scripts over visible question sets, displaying pass rates a
 ### 5. Audit Trail & Review Queue
 Lists execution history, token costs, individual retrieval/generation latencies, and provides actions to approve or edit responses for the reusable QA bank.
 
-> [!NOTE]
-> *Insert Audit Trail Screenshot Here*
->
 > ![Audit Trail Screenshot](screenshots/audit_trail.png)
